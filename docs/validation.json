@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-15",
+  "release": "0.3.18-preview",
+  "engine": "adp_groups_20261215_01",
+  "distribution_tests": {
+    "Chinese": {
+      "language": "Chinese",
+      "success": true,
+      "tests": 1694,
+      "suites": [
+        {
+          "suite": "core",
+          "modules": 137,
+          "tests": 1671,
+          "success": true,
+          "seconds": 136.29,
+          "failures": []
+        },
+        {
+          "suite": "loopback",
+          "modules": 1,
+          "tests": 23,
+          "success": true,
+          "seconds": 2.57,
+          "failures": []
+        }
+      ]
+    },
+    "English": {
+      "language": "English",
+      "success": true,
+      "tests": 1694,
+      "suites": [
+        {
+          "suite": "core",
+          "modules": 137,
+          "tests": 1671,
+          "success": true,
+          "seconds": 136.26,
+          "failures": []
+        },
+        {
+          "suite": "loopback",
+          "modules": 1,
+          "tests": 23,
+          "success": true,
+          "seconds": 2.55,
+          "failures": []
+        }
+      ]
+    }
+  },
+  "scope": "Software regression on the reviewed public tree; not a count of crystals or a scientific correctness rate.",
+  "runtime_and_test_python_identical_to_selected_source": true,
+  "new_crystal_calculations_for_publication": 0,
+  "new_official_submissions_for_publication": 0,
+  "optional_conformer_generator": {
+    "external_dependency": "RDKit",
+    "bundled": false,
+    "execution_covered_by_this_regression": false
+  },
+  "performance_claim": "No whole-workflow speedup or token saving is claimed."
+}

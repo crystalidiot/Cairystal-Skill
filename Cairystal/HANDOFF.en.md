@@ -1,0 +1,27 @@
+# Cairystal handoff
+
+Release: `adp_groups_20261215_01`. No conversation history is required. Choose English/small-molecule-crystal or Chinese/small-molecule-crystal, read INSTALL.md, verify_package.py and the chosen SKILL.md, configure this computer, and run doctor and offline acceptance before a real sample.
+
+This is a Windows x64 / Python 3.12 workflow. It calls the user's authorized SHELX and PLATON installations and can use Word or LibreOffice plus Poppler for optional page rendering. Programs, model weights, scientific datasets and account credentials are not distributed in this archive.
+
+Use cairystal.py as the unified entry. Normal verified steps continue automatically. The selected OMIT working model now supplies the coordinator's validation summary. The standalone resume-delivery CLI generates both Word tables and publishes them to the recorded specimen directory (or --data-dir). Existing reports can be rechecked without re-solving or uploading again. Chemistry, H, disorder and occupancy ambiguities remain evidence-based review work. A low R or zero A/B alerts is not proof of correctness.
+
+Final customer artifacts belong under the original specimen directory/Cairystal: final CIF, IUCr_checkCIF.pdf, Chinese DOCX and English DOCX. Preserve input hashes, baseline models, comparisons and logs. Existing task authorization is reused within scope. Bind official receipts to the exact submitted CIF, and do not repeat submissions with uncertain outcomes.
+
+For ChatGPT/Codex, WorkBuddy or a Feishu-connected agent, first confirm that the host can read files and execute the required local Windows programs. A cloud-only chat or a file attachment alone does not supply these abilities. Single-language skill import ZIPs are included; this archive does not contain a Feishu bot or a universal adapter. WorkBuddy/Feishu end-to-end execution has not been certified here.
+
+Keep the installed version fixed for ongoing jobs; install updates beside it for new jobs. Report failures with release, stage, logs and a support record. Do not include unpublished diffraction data in feedback without separate authorization.
+
+The existing noncommercial academic license and third-party notices remain applicable. Contact: caizhuoerr@qq.com; WeChat: crystal-idiot.
+
+
+
+
+One cairystal.py entry; use version --json and workflow. Start new jobs with the standard autorun workflow. Read CHANGELOG.md and VALIDATION.md. Work-model convergence alone does not establish correctness.
+
+
+2026-12-07 · Use this command to export both Word tables from an existing final CIF.
+
+```text
+python -B cairystal.py run report-tables -- --cif model.cif --output tables
+```

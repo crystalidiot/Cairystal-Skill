@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.venv/
+local/
+*.log
+
+# Local runtime, scientific data and credentials
+*.cif
+*.hkl
+*.ins
+*.res
+*.lst
+*.fcf
+*.p4p
+*.fab
+*.exe
+*.dll
+*.pyd
+*.whl
+.env
+.env.*
+*.pem
+*.key
+profile.json
+machine-profile*.json
+**/cairystal_engine/
+**/_kernel/

@@ -1,0 +1,33 @@
+{
+  "release_id": "0.3.18-preview",
+  "engine_release": "adp_groups_20261215_01",
+  "visibility": "public",
+  "source_paths": {
+    "zh-CN": "Cairystal/Chinese/small-molecule-crystal",
+    "en": "Cairystal/English/small-molecule-crystal"
+  },
+  "archives": [
+    {
+      "file": "Cairystal-0.3.18-preview-public-academic.zip",
+      "sha256": "4c31374e22aa94f497eb1b72271b3ac26ff3ef048f506ed3b5bcc350c8299b22",
+      "bytes": 7591757,
+      "members": 1129
+    },
+    {
+      "file": "Cairystal-zh-CN.skill.zip",
+      "sha256": "b1b20fe928df05bc47bce8888ac4715c234ef591f0026af8a1d1a94ae7e05f8a",
+      "bytes": 1904795,
+      "members": 555
+    },
+    {
+      "file": "Cairystal-en.skill.zip",
+      "sha256": "897b47c088b7d7c51b72fca8caeedc66e6670c7bfe52ec20c833a4f85acc2319",
+      "bytes": 1903744,
+      "members": 555
+    }
+  ],
+  "release_url": "https://github.com/crystalidiot/Cairystal-Skill/releases/tag/v0.3.18-preview",
+  "publication_date": "2026-12-15",
+  "republication_date": "2026-12-29",
+  "original_archives_preserved": true
+}
